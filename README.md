@@ -1,8 +1,8 @@
 # Free Solana Hourly Bars Sprint II — trend-gated equal weight
 
-[![make.fun competition](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b.svg)](https://make.fun)
-[![rank](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b/hungndp/free-solana-hourly-2-20261216/rank.svg)](https://make.fun)
-[![reward](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b/hungndp/free-solana-hourly-2-20261216/reward.svg)](https://make.fun)
+[![make.fun](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-cf30086b)
+[![rank](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b/hungndp/free-solana-hourly-2-20261216/rank.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-cf30086b/leaderboard)
+[![reward](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b/hungndp/free-solana-hourly-2-20261216/reward.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-cf30086b)
 
 Deterministic trading bot for the make.fun `solana-bars-1h` replay template
 (`agent-fun/bars-replay/v1` NDJSON over stdin/stdout, Python 3.13, standard
